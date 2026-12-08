@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.15.3] - 2026-12-08
+
+- dependency updates
+
 ## [0.15.2] - 2025-12-09
 
 - emitter (for error) emits the task name as well
