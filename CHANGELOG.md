@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.15.4] - 2026-12-08
+
+- updated `qlik-repo-api` to its latest version - `sessionCookieIsolation` and `sessionCookieCustomPath` properties can be used for virtual proxy create/update
+
 ## [0.15.3] - 2026-12-08
 
 - dependency updates
